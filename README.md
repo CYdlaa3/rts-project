@@ -91,4 +91,5 @@ report     C=14 T= 60 prio=1  runs= ...  worst= 53 ms  misses=0
 |-------|---------|
 | `sketch.ino`   | المهام الدورية في FreeRTOS + مهمة التقرير |
 | `diagram.json` | دارة Wokwi (ESP32 + LED عدد 2) |
-| `README.md`    | هذا الملف |
+| `README.md`    | هذا الملف 
+https://wokwi.com/projects/481921939938285569
